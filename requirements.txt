@@ -1,0 +1,7 @@
+mlflow
+optuna
+scikit-learn
+pandas
+matplotlib
+seaborn
+jupyter
